@@ -2,43 +2,43 @@
   {
     "name": "African American Studies",
     "meta_category": "area_studies",
-    "event_count": 25,
+    "event_count": 27,
     "is_selected": false
   },
   {
     "name": "Anthropology",
     "meta_category": "social_sciences",
-    "event_count": 45,
+    "event_count": 102,
     "is_selected": false
   },
   {
     "name": "Art & Archaeology",
     "meta_category": "arts_humanities",
-    "event_count": 60,
+    "event_count": 63,
     "is_selected": false
   },
   {
     "name": "CBE",
     "meta_category": "sciences_engineering",
-    "event_count": 9,
+    "event_count": 7,
     "is_selected": false
   },
   {
     "name": "CEE",
     "meta_category": "sciences_engineering",
-    "event_count": 8,
+    "event_count": 11,
     "is_selected": false
   },
   {
     "name": "CITP",
     "meta_category": "interdisciplinary",
-    "event_count": 27,
+    "event_count": 25,
     "is_selected": false
   },
   {
     "name": "Classics",
     "meta_category": "arts_humanities",
-    "event_count": 12,
+    "event_count": 11,
     "is_selected": false
   },
   {
@@ -50,13 +50,13 @@
   {
     "name": "ECE",
     "meta_category": "sciences_engineering",
-    "event_count": 7,
+    "event_count": 8,
     "is_selected": false
   },
   {
     "name": "EEB",
     "meta_category": "sciences_engineering",
-    "event_count": 32,
+    "event_count": 29,
     "is_selected": false
   },
   {
@@ -68,43 +68,43 @@
   {
     "name": "English",
     "meta_category": "arts_humanities",
-    "event_count": 41,
+    "event_count": 38,
     "is_selected": false
   },
   {
     "name": "Gender & Sexuality Studies",
     "meta_category": "interdisciplinary",
-    "event_count": 10,
+    "event_count": 11,
     "is_selected": false
   },
   {
     "name": "Geosciences",
     "meta_category": "sciences_engineering",
-    "event_count": 63,
+    "event_count": 64,
     "is_selected": false
   },
   {
     "name": "Hellenic Studies",
     "meta_category": "area_studies",
-    "event_count": 20,
+    "event_count": 19,
     "is_selected": false
   },
   {
     "name": "History",
     "meta_category": "arts_humanities",
-    "event_count": 78,
+    "event_count": 75,
     "is_selected": false
   },
   {
     "name": "MAE",
     "meta_category": "sciences_engineering",
-    "event_count": 8,
+    "event_count": 9,
     "is_selected": false
   },
   {
     "name": "Mathematics",
     "meta_category": "sciences_engineering",
-    "event_count": 40,
+    "event_count": 38,
     "is_selected": false
   },
   {
@@ -116,19 +116,19 @@
   {
     "name": "Music",
     "meta_category": "arts_humanities",
-    "event_count": 44,
+    "event_count": 45,
     "is_selected": false
   },
   {
     "name": "Near Eastern Studies",
     "meta_category": "area_studies",
-    "event_count": 36,
+    "event_count": 33,
     "is_selected": false
   },
   {
     "name": "Neuroscience (PNI)",
     "meta_category": "sciences_engineering",
-    "event_count": 19,
+    "event_count": 21,
     "is_selected": false
   },
   {
@@ -140,43 +140,43 @@
   {
     "name": "Philosophy",
     "meta_category": "arts_humanities",
-    "event_count": 38,
+    "event_count": 37,
     "is_selected": false
   },
   {
     "name": "Physics",
     "meta_category": "sciences_engineering",
-    "event_count": 156,
+    "event_count": 158,
     "is_selected": false
   },
   {
     "name": "Psychology",
     "meta_category": "social_sciences",
-    "event_count": 27,
+    "event_count": 26,
     "is_selected": false
   },
   {
     "name": "Religion",
     "meta_category": "arts_humanities",
-    "event_count": 12,
+    "event_count": 11,
     "is_selected": false
   },
   {
     "name": "Slavic Languages",
     "meta_category": "arts_humanities",
-    "event_count": 50,
+    "event_count": 44,
     "is_selected": false
   },
   {
     "name": "Sociology",
     "meta_category": "social_sciences",
-    "event_count": 5,
+    "event_count": 6,
     "is_selected": false
   },
   {
     "name": "UCHV",
     "meta_category": "interdisciplinary",
-    "event_count": 51,
+    "event_count": 54,
     "is_selected": false
   },
   {
