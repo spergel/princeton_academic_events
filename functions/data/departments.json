@@ -2,109 +2,109 @@
   {
     "name": "African American Studies",
     "meta_category": "area_studies",
-    "event_count": 23,
+    "event_count": 25,
     "is_selected": false
   },
   {
     "name": "Anthropology",
     "meta_category": "social_sciences",
-    "event_count": 109,
+    "event_count": 111,
     "is_selected": false
   },
   {
     "name": "Art & Archaeology",
     "meta_category": "arts_humanities",
-    "event_count": 63,
+    "event_count": 60,
     "is_selected": false
   },
   {
     "name": "CBE",
     "meta_category": "sciences_engineering",
-    "event_count": 6,
+    "event_count": 5,
     "is_selected": false
   },
   {
     "name": "CEE",
     "meta_category": "sciences_engineering",
-    "event_count": 12,
+    "event_count": 13,
     "is_selected": false
   },
   {
     "name": "CITP",
     "meta_category": "interdisciplinary",
-    "event_count": 25,
+    "event_count": 23,
     "is_selected": false
   },
   {
     "name": "Classics",
     "meta_category": "arts_humanities",
-    "event_count": 9,
+    "event_count": 7,
     "is_selected": false
   },
   {
     "name": "Comparative Literature",
     "meta_category": "arts_humanities",
-    "event_count": 10,
+    "event_count": 9,
     "is_selected": false
   },
   {
     "name": "ECE",
     "meta_category": "sciences_engineering",
-    "event_count": 10,
+    "event_count": 12,
     "is_selected": false
   },
   {
     "name": "EEB",
     "meta_category": "sciences_engineering",
-    "event_count": 21,
+    "event_count": 30,
     "is_selected": false
   },
   {
     "name": "Economics",
     "meta_category": "social_sciences",
-    "event_count": 20,
+    "event_count": 19,
     "is_selected": false
   },
   {
     "name": "English",
     "meta_category": "arts_humanities",
-    "event_count": 34,
+    "event_count": 35,
     "is_selected": false
   },
   {
     "name": "Gender & Sexuality Studies",
     "meta_category": "interdisciplinary",
-    "event_count": 12,
+    "event_count": 11,
     "is_selected": false
   },
   {
     "name": "Geosciences",
     "meta_category": "sciences_engineering",
-    "event_count": 64,
+    "event_count": 66,
     "is_selected": false
   },
   {
     "name": "Hellenic Studies",
     "meta_category": "area_studies",
-    "event_count": 18,
+    "event_count": 16,
     "is_selected": false
   },
   {
     "name": "History",
     "meta_category": "arts_humanities",
-    "event_count": 73,
+    "event_count": 66,
     "is_selected": false
   },
   {
     "name": "MAE",
     "meta_category": "sciences_engineering",
-    "event_count": 7,
+    "event_count": 8,
     "is_selected": false
   },
   {
     "name": "Mathematics",
     "meta_category": "sciences_engineering",
-    "event_count": 34,
+    "event_count": 17,
     "is_selected": false
   },
   {
@@ -116,19 +116,19 @@
   {
     "name": "Music",
     "meta_category": "arts_humanities",
-    "event_count": 40,
+    "event_count": 36,
     "is_selected": false
   },
   {
     "name": "Near Eastern Studies",
     "meta_category": "area_studies",
-    "event_count": 31,
+    "event_count": 29,
     "is_selected": false
   },
   {
     "name": "Neuroscience (PNI)",
     "meta_category": "sciences_engineering",
-    "event_count": 20,
+    "event_count": 19,
     "is_selected": false
   },
   {
@@ -140,19 +140,19 @@
   {
     "name": "Philosophy",
     "meta_category": "arts_humanities",
-    "event_count": 37,
+    "event_count": 36,
     "is_selected": false
   },
   {
     "name": "Physics",
     "meta_category": "sciences_engineering",
-    "event_count": 165,
+    "event_count": 174,
     "is_selected": false
   },
   {
     "name": "Psychology",
     "meta_category": "social_sciences",
-    "event_count": 26,
+    "event_count": 24,
     "is_selected": false
   },
   {
@@ -176,7 +176,7 @@
   {
     "name": "UCHV",
     "meta_category": "interdisciplinary",
-    "event_count": 53,
+    "event_count": 51,
     "is_selected": false
   },
   {
