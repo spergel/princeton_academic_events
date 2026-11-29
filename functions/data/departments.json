@@ -2,19 +2,19 @@
   {
     "name": "African American Studies",
     "meta_category": "area_studies",
-    "event_count": 25,
+    "event_count": 24,
     "is_selected": false
   },
   {
     "name": "Anthropology",
     "meta_category": "social_sciences",
-    "event_count": 111,
+    "event_count": 114,
     "is_selected": false
   },
   {
     "name": "Art & Archaeology",
     "meta_category": "arts_humanities",
-    "event_count": 60,
+    "event_count": 61,
     "is_selected": false
   },
   {
@@ -44,13 +44,13 @@
   {
     "name": "Comparative Literature",
     "meta_category": "arts_humanities",
-    "event_count": 9,
+    "event_count": 10,
     "is_selected": false
   },
   {
     "name": "ECE",
     "meta_category": "sciences_engineering",
-    "event_count": 12,
+    "event_count": 13,
     "is_selected": false
   },
   {
@@ -68,7 +68,7 @@
   {
     "name": "English",
     "meta_category": "arts_humanities",
-    "event_count": 35,
+    "event_count": 30,
     "is_selected": false
   },
   {
@@ -80,13 +80,13 @@
   {
     "name": "Geosciences",
     "meta_category": "sciences_engineering",
-    "event_count": 66,
+    "event_count": 67,
     "is_selected": false
   },
   {
     "name": "Hellenic Studies",
     "meta_category": "area_studies",
-    "event_count": 16,
+    "event_count": 15,
     "is_selected": false
   },
   {
@@ -134,13 +134,13 @@
   {
     "name": "ORFE",
     "meta_category": "sciences_engineering",
-    "event_count": 12,
+    "event_count": 11,
     "is_selected": false
   },
   {
     "name": "Philosophy",
     "meta_category": "arts_humanities",
-    "event_count": 36,
+    "event_count": 37,
     "is_selected": false
   },
   {
@@ -152,19 +152,19 @@
   {
     "name": "Psychology",
     "meta_category": "social_sciences",
-    "event_count": 24,
+    "event_count": 22,
     "is_selected": false
   },
   {
     "name": "Religion",
     "meta_category": "arts_humanities",
-    "event_count": 10,
+    "event_count": 8,
     "is_selected": false
   },
   {
     "name": "Slavic Languages",
     "meta_category": "arts_humanities",
-    "event_count": 39,
+    "event_count": 35,
     "is_selected": false
   },
   {

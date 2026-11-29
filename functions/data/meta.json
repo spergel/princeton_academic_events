@@ -5,12 +5,12 @@
     "version": "1.0.0"
   },
   "stats": {
-    "total_events": 1009,
+    "total_events": 1001,
     "total_departments": 31,
-    "last_updated": "2026-11-22T09:00:16Z"
+    "last_updated": "2026-11-29T09:37:23Z"
   },
   "build_info": {
-    "build_date": "2026-11-22T09:00:16Z",
+    "build_date": "2026-11-29T09:37:23Z",
     "data_source": "Princeton University Department Websites",
     "update_frequency": "Weekly"
   }
