@@ -8,13 +8,13 @@
   {
     "name": "Anthropology",
     "meta_category": "social_sciences",
-    "event_count": 101,
+    "event_count": 71,
     "is_selected": false
   },
   {
     "name": "Art & Archaeology",
     "meta_category": "arts_humanities",
-    "event_count": 46,
+    "event_count": 44,
     "is_selected": false
   },
   {
@@ -26,19 +26,19 @@
   {
     "name": "CEE",
     "meta_category": "sciences_engineering",
-    "event_count": 6,
+    "event_count": 4,
     "is_selected": false
   },
   {
     "name": "CITP",
     "meta_category": "interdisciplinary",
-    "event_count": 16,
+    "event_count": 14,
     "is_selected": false
   },
   {
     "name": "Classics",
     "meta_category": "arts_humanities",
-    "event_count": 4,
+    "event_count": 2,
     "is_selected": false
   },
   {
@@ -50,13 +50,13 @@
   {
     "name": "ECE",
     "meta_category": "sciences_engineering",
-    "event_count": 8,
+    "event_count": 6,
     "is_selected": false
   },
   {
     "name": "EEB",
     "meta_category": "sciences_engineering",
-    "event_count": 21,
+    "event_count": 17,
     "is_selected": false
   },
   {
@@ -68,13 +68,13 @@
   {
     "name": "English",
     "meta_category": "arts_humanities",
-    "event_count": 25,
+    "event_count": 27,
     "is_selected": false
   },
   {
     "name": "Gender & Sexuality Studies",
     "meta_category": "interdisciplinary",
-    "event_count": 3,
+    "event_count": 2,
     "is_selected": false
   },
   {
@@ -86,55 +86,55 @@
   {
     "name": "Hellenic Studies",
     "meta_category": "area_studies",
-    "event_count": 8,
+    "event_count": 5,
     "is_selected": false
   },
   {
     "name": "History",
     "meta_category": "arts_humanities",
-    "event_count": 55,
+    "event_count": 48,
     "is_selected": false
   },
   {
     "name": "MAE",
     "meta_category": "sciences_engineering",
-    "event_count": 6,
+    "event_count": 5,
     "is_selected": false
   },
   {
     "name": "Mathematics",
     "meta_category": "sciences_engineering",
-    "event_count": 8,
+    "event_count": 7,
     "is_selected": false
   },
   {
     "name": "Molecular Biology",
     "meta_category": "sciences_engineering",
-    "event_count": 19,
+    "event_count": 18,
     "is_selected": false
   },
   {
     "name": "Music",
     "meta_category": "arts_humanities",
-    "event_count": 26,
+    "event_count": 69,
     "is_selected": false
   },
   {
     "name": "Near Eastern Studies",
     "meta_category": "area_studies",
-    "event_count": 29,
+    "event_count": 28,
     "is_selected": false
   },
   {
     "name": "Neuroscience (PNI)",
     "meta_category": "sciences_engineering",
-    "event_count": 16,
+    "event_count": 13,
     "is_selected": false
   },
   {
     "name": "ORFE",
     "meta_category": "sciences_engineering",
-    "event_count": 4,
+    "event_count": 2,
     "is_selected": false
   },
   {
@@ -152,37 +152,37 @@
   {
     "name": "Psychology",
     "meta_category": "social_sciences",
-    "event_count": 18,
+    "event_count": 15,
     "is_selected": false
   },
   {
     "name": "Religion",
     "meta_category": "arts_humanities",
-    "event_count": 4,
+    "event_count": 1,
     "is_selected": false
   },
   {
     "name": "Slavic Languages",
     "meta_category": "arts_humanities",
-    "event_count": 20,
+    "event_count": 15,
     "is_selected": false
   },
   {
     "name": "Sociology",
     "meta_category": "social_sciences",
-    "event_count": 3,
+    "event_count": 4,
     "is_selected": false
   },
   {
     "name": "UCHV",
     "meta_category": "interdisciplinary",
-    "event_count": 39,
+    "event_count": 37,
     "is_selected": false
   },
   {
     "name": "politics",
     "meta_category": "social_sciences",
-    "event_count": 20,
+    "event_count": 19,
     "is_selected": false
   }
 ]
